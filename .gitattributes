@@ -1,0 +1,5 @@
+# Shell scripts must never carry CRLF line endings (bash breaks on them).
+*.sh text eol=lf
+# docs/API.md is committed with CRLF endings and no text normalization (git
+# already treats it as i/-text); keep it byte-stable so diffs stay minimal.
+docs/API.md -text

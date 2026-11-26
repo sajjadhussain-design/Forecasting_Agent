@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+data/*.sqlite3
+data/*.sqlite3-shm
+data/*.sqlite3-wal
+data/upag_raw_*.json
+data/snapshots/
+data/corrections_log.csv
+data/pull_upag_dash.lock
+.pytest_cache/
+.streamlit/
+data/*.sqlite3.bak

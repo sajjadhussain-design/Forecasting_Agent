@@ -1,0 +1,12 @@
+**
+!requirements.txt
+!src/
+!src/**
+!data/
+!data/Onion_Model_Ready_Dataset_Chronos2_2026-10-26_Interpolated_Metric_Quintal.csv
+!data/Onion_Daily_Price_Forecasting_Dataset_2022-01-01_to_2026-10-25.csv
+!data/Onion_AP_Monthly_Dataset_with_Prices_2022-01_to_2026-10.csv
+!data/District_Wise_Average_Onions_2020-01-01_to_2026-11-03.csv
+!data/District_Wise_Average_Onions_Chronos2_180day_forecast.csv
+**/__pycache__/
+**/*.py[cod]
